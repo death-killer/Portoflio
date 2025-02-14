@@ -26,6 +26,12 @@ git commit -am "%COMMIT_MESSAGE%"
 :: Set the branch to main
 git branch -M main
 
+:: Check if the remote origin already exists
+git remote | find "origin" >nul
+if %errorlevel%==0 (
+    git remote remove origin
+)
+
 :: Add the remote URL
 git remote add origin "%REMOTE_URL%"
 
