@@ -10,8 +10,8 @@
     <meta name="keywords" content="personal, portfolio new, html, one page, bootstrap, new html template, design, creative, onepage, clean, modern">
     <meta name="author" content="Tanvir Hossain">
     <!-- PAGE TITLE -->
-    <title>Nino - Modern Portfolio Template</title>
-    <link rel="icon" type="image/x-icon" href="assets/images/favicon.png">
+    <title>Hichem - Software Engineere</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon2.png">
     <!-- ALL GOOGLE FONTS -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -87,7 +87,7 @@
                         <div class="col-xl-2 col-lg-2 col-md-6 col-6 col-sm-3">
                             <div class="logo-area">
                                 <div class="logo">
-                                    <a href="index.html"><img src="assets/images/logo.png" alt=""></a>
+                                    <a href="index.html"><img src="assets/images/logo2.png" alt=""></a>
                                 </div>
                             </div>
                         </div>
@@ -104,7 +104,7 @@
                                                 <li><a href="single-project.html">Single Portfolio</a></li>
                                             </ul>
                                         </li>
-                                        <li><a href="blog.html" class="linkstyle">Blog</a></li>
+                                        <!-- <li><a href="blog.html" class="linkstyle">Blog</a></li> -->
                                         <li><a href="contact.html" class="linkstyle">Contact</a></li>
                                     </ul>
                                 </nav>
@@ -158,89 +158,102 @@
             </div>
             <div class="row">
                 <div class="col-lg-4">
-                    <div class="contact-content-part  wow fadeInUp delay-0-2s">
-                        <!-- START CONTACT SINGLEDESIGN AREA -->
+                    <div class="contact-content-part wow fadeInUp delay-0-2s">
                         <div class="single-contact wow fadeInUp" data-wow-delay=".2s">
                             <span class="circle-btn">
                                 <i class="ri-map-pin-line"></i>
                             </span>
-                            <h2>our office:</h2>
-                            <p>Jurain,Dhaka Bangladesh</p>
+                            <h2>location:</h2>
+                            <p>algeria, algiers</p>
                         </div>
-                        <!-- / END CONTACT SINGLEDESIGN AREA -->
-                        <!-- START CONTACT SINGLEDESIGN AREA -->
                         <div class="single-contact wow fadeInUp" data-wow-delay=".4s">
                             <span class="circle-btn">
                                 <i class="ri-headphone-line"></i>
                             </span>
                             <h2>contact number:</h2>
-                            <p>+1234321321</p>
+                            <p>+213673571182</p>
                         </div>
-                        <!-- / END CONTACT SINGLEDESIGN AREA -->
-                        <!-- START CONTACT SINGLEDESIGN AREA -->
                         <div class="single-contact wow fadeInUp" data-wow-delay=".6s">
                             <span class="circle-btn">
                                 <i class="ri-mail-line"></i>
                             </span>
-                            <h2>Email us:</h2>
-                            <p>websitename@mail.com</p>
+                            <h2>Email me:</h2>
+                            <p>hichem.merabet@univ-constantine2.dz</p>
                         </div>
-                        <!-- / END CONTACT SINGLEDESIGN AREA -->
-                        <!-- START CONTACT SINGLEDESIGN AREA -->
                         <div class="single-contact wow fadeInUp" data-wow-delay=".6s">
                             <h2>Socials</h2>
                             <div class="about-social">
-                            <ul>
-                                <li><a href=""><i class="ri-facebook-circle-fill"></i></a></li>
-                                <li><a href=""><i class="ri-twitter-x-line"></i></a></li>
-                                <li><a href=""><i class="ri-linkedin-fill"></i></a></li>
-                                <li><a href=""><i class="ri-github-line"></i></a></li>
-                            </ul>
+                                <ul>
+                                    <li>
+                                        <a href="https://wa.me/213673571182" target="_blank">
+                                            <i class="ri-whatsapp-line"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://t.me/deathkiller34" target="_blank">
+                                            <i class="ri-telegram-fill"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://www.linkedin.com/in/hichem-merabet-893729336/" target="_blank">
+                                            <i class="ri-linkedin-fill"></i>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="https://github.com/death-killer" target="_blank">
+                                            <i class="ri-github-line"></i>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
                         </div>
-                        </div>
-                        <!-- / END CONTACT SINGLEDESIGN AREA -->
                     </div>
                 </div>
-                <!-- START CONTACT FORM DESIGN AREA -->
-                <div class="col-lg-8">
+                                    <div class="col-lg-8">
                     <div class="contact-form contact-form-area wow fadeInUp delay-0-4s">
-                        <form id="contactForm" class="contact-form" action="#" method="post">
+                        <form id="contactForm" class="contact-form" onsubmit="sendEmail(event)">
                             <div class="row">
                                 <div class="col-md-6">
                                     <div class="form-group">
                                         <label for="name">Full Name</label>
-                                        <input type="text" id="name" class="form-control" value="" placeholder="Steve Milner" required="" data-error="Please enter your Name" />
-                                        <label for="name" class="for-icon"><i class="far fa-user"></i></label>
+                                        <input type="text" id="name" class="form-control" name="name" placeholder="Steve Milner" required data-error="Please enter your Name">
+                                        <label for="name" class="for-icon">
+                                            <i class="far fa-user"></i>
+                                        </label>
                                         <div class="help-block with-errors"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-6">
                                     <div class="form-group">
                                         <label for="email">Email Address</label>
-                                        <input type="email" id="email" class="form-control" value="" placeholder="hello@websitename.com" required="" data-error="Please enter your Email" />
-                                        <label for="email" class="for-icon"><i class="far fa-envelope"></i></label>
+                                        <input type="email" id="email" class="form-control" name="email" placeholder="hello@websitename.com" required data-error="Please enter your Email">
+                                        <label for="email" class="for-icon">
+                                            <i class="far fa-envelope"></i>
+                                        </label>
                                         <div class="help-block with-errors"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-12">
                                     <div class="form-group">
-                                        <label for="name">Subject</label>
-                                        <input type="text" id="subject" class="form-control" value="" placeholder="Your Subject" required="" data-error="Please enter your Name" />
-                                        <label for="name" class="for-icon"><i class="far fa-user"></i></label>
+                                        <label for="subject">Subject</label>
+                                        <input type="text" id="subject" class="form-control" name="subject" placeholder="Your Subject" required data-error="Please enter your Subject">
+                                        <label for="subject" class="for-icon">
+                                            <i class="far fa-user"></i>
+                                        </label>
                                         <div class="help-block with-errors"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-12">
                                     <div class="form-group">
                                         <label for="message">Your Message</label>
-                                        <textarea name="message" id="message" class="form-control" rows="4" placeholder="Write Your message" required="" data-error="Please Write your Message"></textarea>
+                                        <textarea name="message" id="message" class="form-control" rows="4" placeholder="Write Your message" required data-error="Please Write your Message"></textarea>
                                         <div class="help-block with-errors"></div>
                                     </div>
                                 </div>
                                 <div class="col-md-12">
                                     <div class="form-group mb-0">
                                         <button type="submit" class="theme-btn">
-                                            Send Me Message <i class="ri-mail-line"></i>
+                                            Send Me Message<i class="ri-mail-line"></i>
                                         </button>
                                         <div id="msgSubmit" class="hidden"></div>
                                     </div>
@@ -253,7 +266,21 @@
                         </form>
                     </div>
                 </div>
-                <!-- / END CONTACT FORM DESIGN AREA -->
+                
+                <script>
+                    function sendEmail(event) {
+                        event.preventDefault();
+                        
+                        const name = document.getElementById('name').value;
+                        const email = document.getElementById('email').value;
+                        const subject = document.getElementById('subject').value;
+                        const message = document.getElementById('message').value;
+                        
+                        const mailtoLink = `mailto:hichem.merabet@univ-constantine2.dz?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\nMessage:\n' + message)}`;
+                        
+                        window.location.href = mailtoLink;
+                    }
+                </script>
             </div>
         </div>
     </section>
