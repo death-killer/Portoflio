@@ -38,6 +38,63 @@
     <link rel="stylesheet" href="assets/css/style.css" />
     <!-- RESPONSIVE CSS -->
     <link rel="stylesheet" href="assets/css/responsive.css">
+    
+    <!-- Custom CSS for tech stack -->
+    <style>
+        .tech-stack {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        
+        .tech-item {
+            background: #f8f9fa;
+            color: #333;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            border: 2px solid #e9ecef;
+            transition: all 0.3s ease;
+        }
+        
+        .tech-item:hover {
+            background: #ECCA5A;
+            color: white;
+            border-color: #ECCA5A;
+        }
+        
+        .single-info .tech-stack {
+            margin-bottom: 0;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 20px 0;
+        }
+        
+        .feature-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 25px;
+        }
+        
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #eee;
+            font-weight: bold;
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+    </style>
+    
     <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
     <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
     <!--[if lt IE 9]>
@@ -102,6 +159,7 @@
                                             <ul class="sub-menu">
                                                 <li><a href="projects.html">Projects List</a></li>
                                                 <li><a href="single-project.html">E-COMMERCE</a></li>
+                                                <li><a href="nutrition-fitness-project.html">FitNut App</a></li>
                                             </ul>
                                         </li>
                                         <!-- <li><a href="blog.html" class="linkstyle">Blog</a></li> -->
@@ -172,6 +230,15 @@
                             <p>Project</p>
                             <h3>Website</h3>
                         </div>
+                        <div class="single-info">
+                            <p>Tech Stack</p>
+                            <div class="tech-stack">
+                                <span class="tech-item">React.js</span>
+                                <span class="tech-item">Python</span>
+                                <span class="tech-item">Django REST</span>
+                                <span class="tech-item">MySQL</span>
+                            </div>
+                        </div>
                     </div>
                     <!-- / END SINGLE LEFT DESIGN AREA -->
                 </div>
@@ -179,10 +246,27 @@
                 <div class="col-lg-8">
                     <div class="single-project-page-right wow fadeInUp delay-0-4s">
                         <h2>
-                            Description
+                            Project Overview
                         </h2>
-                        <p>Commerce has transitioned from traditional marketplaces to digital platforms, demanding innovation, security, and user-friendly experiences. Atlas is designed to meet these needs by providing a seamless and intuitive shopping experience, ensuring accessibility for all users.</p>
-                        <p>With a focus on security and trust, Atlas integrates industry-standard encryption for safe transactions and offers a money-back guarantee to ensure fairness. By addressing the limitations of existing platforms, Atlas aims to redefine online commerce with reliability and transparency.</p>
+                        <p>Atlas is a comprehensive e-commerce multistore platform that bridges the gap between traditional marketplaces and modern digital commerce. Built with cutting-edge technologies, it provides a seamless shopping experience for both customers and vendors.</p>
+                        <p>The platform features a responsive React.js frontend that delivers an intuitive user interface, while the robust Django REST Framework backend ensures scalable API performance. With MySQL database integration, Atlas handles complex product catalogs, user management, and transaction processing with reliability and speed.</p>
+                        
+                        <h3>Key Features</h3>
+                        <ul class="feature-list">
+                            <li>Multi-vendor marketplace supporting multiple stores and sellers</li>
+                            <li>Secure payment processing with multiple payment gateways</li>
+                            <li>Real-time inventory management and stock tracking</li>
+                            <li>Comprehensive admin dashboard for store management</li>
+                            <li>Advanced search and filtering capabilities</li>
+                            <li>Customer reviews and rating system</li>
+                            <li>Mobile-responsive design for all devices</li>
+                            <li>Order tracking and management system</li>
+                            <li>Automated email notifications and alerts</li>
+                            <li>Analytics and reporting tools for vendors</li>
+                        </ul>
+                        
+                        <h3>Technical Architecture</h3>
+                        <p>The platform employs a modern full-stack architecture where React.js handles the dynamic frontend experience, while Django REST Framework provides robust API endpoints for seamless data management. MySQL ensures reliable data storage and retrieval, making Atlas a scalable solution for growing e-commerce businesses.</p>
                     </div>
                 </div>
                 <!-- / END SINGLE RIGHT DESIGN AREA -->
@@ -204,9 +288,9 @@
                     </a>
                 </div>
                 <div class="col-lg-6">
-                    <a href="assets/images/projects/work3.png" class="work-popup">
+                    <a href="assets/images/projects/work6.png" class="work-popup">
                         <div class="single-image wow fadeInUp delay-0-6s">
-                            <img src="assets/images/projects/work3.png" alt="gallery">
+                            <img src="assets/images/projects/work6.png" alt="gallery">
                         </div>
                     </a>
                 </div>
@@ -229,7 +313,7 @@
                 <div class="col-lg-12">
                     <div class="footer-top">
                         <p> Have a project in mind?</p>
-                        <h2><a href="mailto:hello@websitename.com">let's work</a></h2>
+                        <h2><a href="mailto:hichem.merabet@univ-constantine2.dz">let's work</a></h2>
                     </div>
                 </div>
             </div>
