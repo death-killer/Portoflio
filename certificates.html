@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Certificates - Hichem Merabet">
+    <meta name="keywords" content="certificates, achievements, portfolio, Hichem Merabet">
+    <meta name="author" content="Hichem Merabet">
+    <title>Certificates - Hichem Merabet</title>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon2.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/font-awesome-pro.css" />
+    <link rel="stylesheet" href="assets/fonts/remixicon.css" />
+    <link rel="stylesheet" href="assets/css/magnific-popup.css">
+    <link rel="stylesheet" href="assets/css/nice-select.min.css" />
+    <link rel="stylesheet" href="assets/css/animate.min.css" />
+    <link rel="stylesheet" href="assets/css/mobilemenu.css" />
+    <link rel="stylesheet" href="assets/css/slick.min.css" />
+    <link rel="stylesheet" href="assets/css/spacing.css" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <style>
+        .certificate-gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 32px;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .certificate-card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+            padding: 24px 20px 16px 20px;
+            max-width: 340px;
+            width: 100%;
+            text-align: center;
+            transition: box-shadow 0.2s;
+        }
+        .certificate-card:hover {
+            box-shadow: 0 4px 32px rgba(0,123,255,0.13);
+        }
+        .certificate-card img {
+            max-width: 100%;
+            height: 180px;
+            object-fit: contain;
+            border-radius: 8px;
+            margin-bottom: 16px;
+        }
+        .certificate-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: #222;
+        }
+        .certificate-org {
+            font-size: 0.98rem;
+            color: #007bff;
+            margin-bottom: 6px;
+        }
+        .certificate-date {
+            font-size: 0.93rem;
+            color: #888;
+        }
+        @media (max-width: 600px) {
+            .certificate-gallery {
+                gap: 16px;
+            }
+            .certificate-card {
+                padding: 14px 6px 10px 6px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- START PRELOADER AREA-->
+    <div class="preloader">
+        <svg viewbox="0 0 1000 1000" preserveaspectratio="none">
+            <path id="preloaderSvg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+        </svg>
+        <div class="preloader-heading">
+            <div class="load-text">
+                <span>L</span>
+                <span>o</span>
+                <span>a</span>
+                <span>d</span>
+                <span>i</span>
+                <span>n</span>
+                <span>g</span>
+            </div>
+        </div>
+    </div>
+    <!-- END PRELOADER AREA -->
+    <!-- START SCROOL UP DESIGN AREA -->
+    <div class="progress-wrap cursor-pointer">
+        <i class="ri-arrow-up-s-line"></i>
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+    </div>
+    <!-- / END SCROOL UP DESIGN AREA -->
+    <!-- START MAGIC CURSOR AND BALL AREA-->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- / END MAGIC CURSOR AND BALL AREA-->
+    <!-- START MENU DESIGN AREA-->
+    <header class="main-header">
+        <div class="header-upper">
+            <div class="container">
+                <div class="header-inner">
+                    <div class="row align-items-center">
+                        <div class="col-xl-2 col-lg-2 col-md-6 col-6 col-sm-3">
+                            <div class="logo-area">
+                                <div class="logo">
+                                    <a href="index.html"><img src="assets/images/logo2.png" alt=""></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-10 col-lg-10 col-md-6 col-6 col-sm-9">
+                            <div class="main-menu">
+                                <nav id="mobile-menu">
+                                    <ul>
+                                        <li><a href="index.html" class="linkstyle">Home</a></li>
+                                        <li><a href="about.html" class="linkstyle">about</a></li>
+                                        <li><a href="service.html" class="linkstyle">services</a></li>
+                                        <li class="has-dropdown"><a href="projects.html" class="linkstyle">projects</a>
+                                            <ul class="sub-menu">
+                                                <li><a href="projects.html">Projects List</a></li>
+                                                <li><a href="single-project.html">E-COMMERCE</a></li>
+                                                <li><a href="nutrition-fitness-project.html">FitNut App</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="certificates.html" class="linkstyle">Certificates</a></li>
+                                        <li><a href="contact.html" class="linkstyle">Contact</a></li>
+                                    </ul>
+                                </nav>
+                            </div>
+                            <div class="side-menu-icon d-lg-none text-end">
+                                <a href="javascript:void(0)" class="info-toggle-btn f-right sidebar-toggle-btn"><i class="fal fa-bars"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- // END MENU DESIGN AREA-->
+    <!-- START MOBILE MENU DESIGN AREA-->
+    <div class="sidebar__area">
+        <div class="sidebar__wrapper">
+            <div class="sidebar__close">
+                <button class="sidebar__close-btn" id="sidebar__close-btn">
+                    <i class="fal fa-times"></i>
+                </button>
+            </div>
+            <div class="sidebar__content mt-50 mb-20">
+                <div class="mobile-menu fix"></div>
+            </div>
+        </div>
+    </div>
+    <div class="body-overlay"></div>
+    <!-- // END MOBILE MENU DESIGN AREA-->
+    <!-- START CERTIFICATES PAGE DESIGN AREA -->
+    <section class="single-page-hero-area">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-12">
+                    <h2>Certificates</h2>
+                    <p>My professional certifications and achievements</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="container pb-60">
+        <div class="certificate-gallery">
+            <!-- Example certificate cards, replace src and text as needed -->
+            <div class="certificate-card" onclick="showCertificateModal(0)">
+                <img src="assets/images/certificates/cert1.png" alt="Certificate 1">
+                <div class="certificate-title">Aws Academy Cloud Foundations</div>
+                <div class="certificate-org">Aws Academy</div>
+                <div class="certificate-date">Issued: 7/2024</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(1)">
+                <img src="assets/images/certificates/cert2.png" alt="Certificate 2">
+                <div class="certificate-title">Scrum Foundations Course</div>
+                <div class="certificate-org">Yesi Educations</div>
+                <div class="certificate-date">Issued: 6/2024</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(2)">
+                <img src="assets/images/certificates/cert3.png" alt="Certificate 3">
+                <div class="certificate-title">A/B Testing In Python</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(3)">
+                <img src="assets/images/certificates/cert4.png" alt="Certificate 3">
+                <div class="certificate-title">Deep Learning With Pytorch</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(4)">
+                <img src="assets/images/certificates/cert5.png" alt="Certificate 1">
+                <div class="certificate-title">FabLab</div>
+                <div class="certificate-org">FabLab</div>
+                <div class="certificate-date">Issued: 12/2023</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(5)">
+                <img src="assets/images/certificates/cert6.png" alt="Certificate 2">
+                <div class="certificate-title">Git and Github</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(6)">
+                <img src="assets/images/certificates/cert7.png" alt="Certificate 3">
+                <div class="certificate-title">Intro to Microsoft Azure</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(7)">
+                <img src="assets/images/certificates/cert8.png" alt="Certificate 3">
+                <div class="certificate-title">Intro to Google Cloud</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(8)">
+                <img src="assets/images/certificates/cert9.png" alt="Certificate 1">
+                <div class="certificate-title">Intro to MCP</div>
+                <div class="certificate-org">claude</div>
+                <div class="certificate-date">Issued: 6/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(9)">
+                <img src="assets/images/certificates/cert10.png" alt="Certificate 2">
+                <div class="certificate-title">Intro to Shell</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(10)">
+                <img src="assets/images/certificates/cert11.png" alt="Certificate 3">
+                <div class="certificate-title">Intro to Vector DB</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(11)">
+                <img src="assets/images/certificates/cert12.png" alt="Certificate 3">
+                <div class="certificate-title">Ai Agents And Agentic Ai</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <div class="certificate-card" onclick="showCertificateModal(12)">
+                <img src="assets/images/certificates/cert13.png" alt="Certificate 3">
+                <div class="certificate-title">SQL</div>
+                <div class="certificate-org">365 Data Science</div>
+                <div class="certificate-date">Issued: 11/2025</div>
+            </div>
+            <!-- Add more certificate cards as needed -->
+        </div>
+    </div>
+    <!-- Certificate Modal -->
+    <div id="certificateModal" style="display:none; position:fixed; z-index:9999; left:0; top:0; width:100vw; height:100vh; background:rgba(0,0,0,0.7); align-items:center; justify-content:center;">
+        <div style="background:#fff; border-radius:16px; max-width:90vw; max-height:90vh; padding:32px 24px; position:relative; box-shadow:0 4px 32px rgba(0,123,255,0.13); display:flex; flex-direction:column; align-items:center;">
+            <span onclick="closeCertificateModal()" style="position:absolute; top:12px; right:18px; font-size:2rem; color:#007bff; cursor:pointer;">&times;</span>
+            
+            <!-- Navigation Arrows -->
+            <div onclick="previousCertificate()" style="position:absolute; left:20px; top:50%; transform:translateY(-50%); font-size:2.5rem; color:#007bff; cursor:pointer; background:rgba(255,255,255,0.9); border-radius:50%; width:50px; height:50px; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0,0.1);">&#8249;</div>
+            <div onclick="nextCertificate()" style="position:absolute; right:20px; top:50%; transform:translateY(-50%); font-size:2.5rem; color:#007bff; cursor:pointer; background:rgba(255,255,255,0.9); border-radius:50%; width:50px; height:50px; display:flex; align-items:center; justify-content:center; box-shadow:0 2px 8px rgba(0,0,0,0.1);">&#8250;</div>
+            
+            <img id="modalCertImg" src="" alt="Certificate" style="max-width:80vw; max-height:60vh; border-radius:10px; margin-bottom:18px; box-shadow:0 2px 16px rgba(0,0,0,0.13);">
+            <div id="modalCertTitle" class="certificate-title" style="font-size:1.3rem;"></div>
+            <div id="modalCertOrg" class="certificate-org"></div>
+            <div id="modalCertDate" class="certificate-date"></div>
+            
+            <!-- Certificate counter -->
+            <div id="certificateCounter" style="margin-top:12px; font-size:0.9rem; color:#888;"></div>
+        </div>
+    </div>
+    <!-- / END CERTIFICATES PAGE DESIGN AREA -->
+    <!-- START FOOTER DESIGN AREA -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="footer-top">
+                        <p> Have a project in mind?</p>
+                        <h2><a href="mailto:hichem.merabet@univ-constantine2.dz">let's work</a></h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 col-sm-6">
+                    <p class="copy-right-text">&copy; Copyright 2025</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- / END FOOTER DESIGN AREA -->
+    <script src="assets/js/jquery-3.6.0.min.js"></script>
+    <script src="assets/js/bootstrap.min.js"></script>
+    <script src="assets/js/appear.min.js"></script>
+    <script src="assets/js/jquery.magnific-popup.min.js"></script>
+    <script src="assets/js/mobilemenu.js"></script>
+    <script src="assets/js/gsap.min.js"></script>
+    <script src="assets/js/ScrollTrigger.min.js"></script>
+    <script src="assets/js/lenis.js"></script>
+    <script src="assets/js/slick.min.js"></script>
+    <script src="assets/js/jquery.nice-select.min.js"></script>
+    <script src="assets/js/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/js/isotope.pkgd.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/script.js"></script>
+    <script>
+// Certificate data array
+const certificates = [
+    {
+        img: 'assets/images/certificates/cert1.png',
+        title: 'Meta Front-End Developer',
+        org: 'Meta (Coursera)',
+        date: 'Issued: Jan 2024'
+    },
+    {
+        img: 'assets/images/certificates/cert2.png',
+        title: 'Deep Learning Specialization',
+        org: 'DeepLearning.AI',
+        date: 'Issued: Dec 2023'
+    },
+    {
+        img: 'assets/images/certificates/cert3.png',
+        title: 'Python for Everybody',
+        org: 'University of Michigan',
+        date: 'Issued: Nov 2022'
+    },
+    {
+        img: 'assets/images/certificates/cert4.png',
+        title: 'Python for Everybody',
+        org: 'University of Michigan',
+        date: 'Issued: Nov 2022'
+    },
+    {
+        img: 'assets/images/certificates/cert5.png',
+        title: 'Meta Front-End Developer',
+        org: 'Meta (Coursera)',
+        date: 'Issued: Jan 2024'
+    },
+    {
+        img: 'assets/images/certificates/cert6.png',
+        title: 'Deep Learning Specialization',
+        org: 'DeepLearning.AI',
+        date: 'Issued: Dec 2023'
+    },
+    {
+        img: 'assets/images/certificates/cert7.png',
+        title: 'Python for Everybody',
+        org: 'University of Michigan',
+        date: 'Issued: Nov 2022'
+    },
+    {
+        img: 'assets/images/certificates/cert8.png',
+        title: 'Python for Everybody',
+        org: 'University of Michigan',
+        date: 'Issued: Nov 2022'
+    },
+    {
+        img: 'assets/images/certificates/cert9.png',
+        title: 'Meta Front-End Developer',
+        org: 'Meta (Coursera)',
+        date: 'Issued: Jan 2024'
+    },
+    {
+        img: 'assets/images/certificates/cert10.png',
+        title: 'Deep Learning Specialization',
+        org: 'DeepLearning.AI',
+        date: 'Issued: Dec 2023'
+    },
+    {
+        img: 'assets/images/certificates/cert11.png',
+        title: 'Python for Everybody',
+        org: 'University of Michigan',
+        date: 'Issued: Nov 2022'
+    },
+    {
+        img: 'assets/images/certificates/cert12.png',
+        title: 'Python for Everybody',
+        org: 'University of Michigan',
+        date: 'Issued: Nov 2022'
+    },
+    {
+        img: 'assets/images/certificates/cert13.png',
+        title: 'Python for Everybody',
+        org: 'University of Michigan',
+        date: 'Issued: Nov 2022'
+    }
+];
+
+let currentCertIndex = 0;
+
+function showCertificateModal(index) {
+    currentCertIndex = index;
+    updateModalContent();
+    document.getElementById('certificateModal').style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+}
+
+function updateModalContent() {
+    const cert = certificates[currentCertIndex];
+    document.getElementById('modalCertImg').src = cert.img;
+    document.getElementById('modalCertTitle').textContent = cert.title;
+    document.getElementById('modalCertOrg').textContent = cert.org;
+    document.getElementById('modalCertDate').textContent = cert.date;
+    document.getElementById('certificateCounter').textContent = `${currentCertIndex + 1} of ${certificates.length}`;
+}
+
+function nextCertificate() {
+    currentCertIndex = (currentCertIndex + 1) % certificates.length;
+    updateModalContent();
+}
+
+function previousCertificate() {
+    currentCertIndex = (currentCertIndex - 1 + certificates.length) % certificates.length;
+    updateModalContent();
+}
+
+function closeCertificateModal() {
+    document.getElementById('certificateModal').style.display = 'none';
+    document.body.style.overflow = '';
+}
+
+// Optional: Close modal on background click
+window.onclick = function(event) {
+    var modal = document.getElementById('certificateModal');
+    if (event.target === modal) {
+        closeCertificateModal();
+    }
+}
+
+// Keyboard navigation
+document.addEventListener('keydown', function(event) {
+    if (document.getElementById('certificateModal').style.display === 'flex') {
+        if (event.key === 'ArrowRight') {
+            nextCertificate();
+        } else if (event.key === 'ArrowLeft') {
+            previousCertificate();
+        } else if (event.key === 'Escape') {
+            closeCertificateModal();
+        }
+    }
+});
+</script>
+</body>
+</html>

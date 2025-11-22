@@ -210,6 +210,10 @@ Version      : 1.0
         text-align: center;
     }
 
+    .hero-content > div {
+        justify-content: center !important;
+    }
+
     .clienti-reviews {
         text-align: center;
         margin-bottom: 40px;
@@ -414,6 +418,10 @@ Version      : 1.0
     .hero-content {
         padding: 0px 10px;
         text-align: center;
+    }
+
+    .hero-content > div {
+        justify-content: center !important;
     }
 
     .clienti-reviews {
